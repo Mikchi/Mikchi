@@ -12,6 +12,7 @@
 Research project using ML to predict user trust and aesthetic perception from website design features.
 - **Tech:** Python, OpenCV, scikit-learn, pandas
 - **Poster:** [View research poster](research-poster.png)
+- **Code and results:** [GitHub repo](https://github.com/Mikchi/website-design-trust-prediction)
 
 ### CardzForKidz Event Website 
 Promotional website for the CardzForKidz club's card-making event.
